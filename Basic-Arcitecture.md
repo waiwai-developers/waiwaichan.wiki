@@ -1,1 +1,1 @@
-<img width="3013" alt="waiwaichan" src="https://github.com/user-attachments/assets/2ec68ab8-7fe1-46d7-a77d-4b2c4e5de961" />
+<img width="3013" alt="waiwaichanを支える？技術" src="https://github.com/user-attachments/assets/b7345291-d97e-495e-ba47-3671f95fe42f" />
